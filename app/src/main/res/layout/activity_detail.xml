@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".DetailActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Gambar Sampul Besar -->
+        <ImageView
+            android:id="@+id/imgDetailCover"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:scaleType="centerCrop"
+            android:contentDescription="Detail Book Cover"
+            tools:src="@tools:sample/backgrounds/scenic" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_margin="24dp">
+
+            <!-- Judul -->
+            <TextView
+                android:id="@+id/txtDetailTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/black"
+                tools:text="Harry Potter and the Sorcerer's Stone"/>
+
+            <!-- Tanggal Rilis -->
+            <TextView
+                android:id="@+id/txtDetailRelease"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                tools:text="Release: Jun 26, 1997"
+                android:textSize="14sp"
+                android:layout_marginTop="8dp" />
+
+            <!-- Deskripsi -->
+            <TextView
+                android:id="@+id/txtDetailDesc"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                tools:text="On his birthday, Harry Potter discovers that he is the son of two well-known wizards, from whom he has inherited magical powers. He must attend a famous school of magic and sorcery..."
+                android:textSize="16sp"
+                android:textColor="@android:color/black"
+                android:layout_marginTop="16dp"
+                android:lineSpacingExtra="4dp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
